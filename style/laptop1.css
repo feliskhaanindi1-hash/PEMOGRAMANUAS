@@ -1,0 +1,225 @@
+:root {
+  --background-color: #243842;
+  --bg-color: #b3cfe5;
+  --primary-color: #ffffff;
+  --font-color: #fff5d6;
+  --debugging: 1px solid red;
+  --button-color: #f6fafd;
+  --logo--color: #ff6b6b;
+  --border-color: #00070c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+  list-style: none;
+  border: none;
+  scroll-behavior: smooth;
+}
+html {
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--background-color);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+.logo {
+  font-size: 2rem;
+  padding: 5px 0 5px 2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.logo a {
+  color: var(--logo--color);
+  font-family: "New Amsterdam", sans-serif;
+}
+
+.navlink {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+}
+.navlink a {
+  width: 100px;
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  z-index: 1;
+  text-decoration: none;
+  color: var(--font-color);
+}
+.navlink a::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 0;
+  height: 10%;
+  background: rgb(248, 243, 243);
+  transition: 0.5s;
+  z-index: -1;
+}
+.navlink a:hover::before {
+  width: 100%;
+}
+.user {
+  padding: 10px 2rem 5px 2rem;
+  align-items: center;
+}
+.user a {
+  justify-content: center;
+  text-align: center;
+  size: 2rem;
+}
+.user a .icon-btn {
+  color: var(--logo--color);
+  font-size: 3rem;
+}
+/* end navbar */
+/* content style */
+.content{
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+.content img{
+    width: 100%; 
+    height: 100dvh;
+  background-size: cover;   
+}
+/* content left */
+.content-left{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    position:absolute;
+    height: 100dvh;
+    align-items: center;
+    justify-content: center;
+    color: var(--font-color);
+    margin-left: 50px;
+    padding: 200px 50px 0 0;
+}
+
+.content-left h1{
+    font-size: 50px;
+    margin: 50px 350px 0 50px;
+    color: var(--primary-color);
+    text-shadow: 25px 10px 10px rgb(191, 54, 63);
+    backdrop-filter: blur(1.5px);
+    border-radius: 10px;
+    
+}
+.content-left h3{
+    font-size: 25px;
+    padding: 10px 300px 15px 0 ;
+    color: var(--primary-color);
+    text-shadow: 15px 10px 10px rgb(191, 54, 63);
+    backdrop-filter: blur(1.5px);
+    border-radius: 10px;
+}
+.content-left p{
+    font-size: 18px;
+    margin-bottom: 50px;
+    line-height: 1.6;
+    text-align: justify;
+    width: 80%;
+    backdrop-filter: blur(1.5px);
+    border-radius: 10px;
+}
+.content-left a{
+    border: 2px solid var(--border-color);
+    padding: 10px;
+    color:  #421213;
+    background-color: rgb(191, 54, 63);
+    transition:  0.5s all ease-in-out;
+    margin:0 400px 10px 0 ;
+}
+.content-left a:hover{
+    transform: scale(1.1);
+
+}
+.btn {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid #7fc4d4;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #7fc4d4;
+    color: #000;
+} 
+/* content right */
+.content-right{
+    display: flex;
+    width: 65%;
+    position: absolute;
+    height: 100dvh;
+    right: 0;
+    justify-content: center;
+    align-items: center;
+    padding-top: 300px ;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    gap:8px;
+    transition: 0.3s;
+}
+
+.container:hover{
+    gap:0;
+}
+.container li{
+    position: relative;
+    overflow: hidden;
+    flex:  0 200px;
+    border-radius: 15px;
+    cursor: pointer;
+    border: 2px solid var(--border-color);
+    box-shadow: 15px 30px 25px rgba(0,0,0,0.4),
+    -10px -25px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease-in-out;
+}
+.container li img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition:0.3s ease;
+}
+.container li:hover{
+    flex: 0 0 50%;
+    scale: 1.1;
+    z-index:10;
+}

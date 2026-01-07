@@ -1,0 +1,163 @@
+:root {
+  --background-color: rgb(4, 3, 65);
+  --font-color1: #efe3c2;
+  --font-color2: #ff0000;
+  --debugging: 1px solid red;
+  --button-color: #85a947;
+  --border-color: #638c6d;
+  --logo--color: #805433;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: var(--background-color);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(255, 0, 0, 0.5);
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+.logo {
+  font-size: 2rem;
+  padding: 5px 0 5px 2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.logo a {
+  color: var(--logo-color);
+  font-family: "New Amsterdam", sans-serif;
+}
+
+.navlink {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+}
+.navlink a {
+  width: 100px;
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  z-index: 1;
+  text-decoration: none;
+  color: var(--font-color);
+}
+.navlink a::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 0;
+  height: 10%;
+  background: rgb(248, 243, 243);
+  transition: 0.5s;
+  z-index: -1;
+}
+.navlink a:hover::before {
+  width: 100%;
+}
+.user {
+  padding: 10px 2rem 5px 2rem;
+  align-items: center;
+}
+.user a {
+  justify-content: center;
+  text-align: center;
+  size: 2rem;
+}
+.user a .icon-btn {
+  color: var(--logo--color);
+  font-size: 3rem;
+}
+/* end navbar */
+/*home selection code*/
+.home {
+  display: flex;
+  width: 80%;
+  margin: 10% 0 10% 10%;
+  justify-content: center;
+  align-items: center;
+}
+.home-img img {
+  width: 20vw;
+  border-radius: 50%;
+  box-shadow: 0 0 25px var(--border-color);
+  cursor: pointer;
+  animation: floatimage 4s ease-in-out infinite;
+  transition: 0.4s ease;
+}
+.home-img img :hover {
+  box-shadow: 0 0 25px var(--border-color), 0 0 35px var(--border-color),
+    0 0 45px var(--border-color);
+}
+.home-content {
+  margin-left: 5rem;
+}
+.home-content h3 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+.home-content h3:nth-of-type(2) {
+  margin-bottom: 1.5rem;
+}
+span {
+  color: var(--font-color2);
+}
+.home-content h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.home-content p {
+  font-size: 1rem;
+  color: var(--font-color1);
+  line-height: 1.6;
+  text-align: justify;
+  width: 70%;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+.social-media a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  background: transparent;
+  border: 0.1rem solid var(--border-color);
+  border-radius: 50%;
+  font-size: 2rem;
+  color: var(--font-color1);
+  margin: 1rem 1rem 2rem 0;
+  transition: 0.3s ease-in-out;
+}
+.social-media a :hover {
+  width: 40px;
+  height: 42px;
+  border-radius: 50%;
+  transform: scale(1.2) translateY(-10px);
+  background-color: var(--button-color);
+  color: var(--border-color);
+  box-shadow: 0 0 25px var(--font-color2);
+}
